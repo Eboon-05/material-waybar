@@ -1,0 +1,72 @@
+#battery,
+#power-profiles-daemon {
+  padding: 4px 12px;
+  color: #000000;
+}
+
+#battery.discharging {
+  background-color: #F5C857;
+}
+
+#battery.charging {
+  background-color: #A3D78A;
+}
+
+#battery.full {
+  background-color: #ABE7B2;
+}
+
+#power-profiles-daemon {
+  font-size: 20px;
+}
+
+#power-profiles-daemon.performance {
+  background-color: #FF5555;
+  color: #ffffff;
+}
+
+#power-profiles-daemon.balanced {
+  background-color: #F1F3E0;
+}
+
+#power-profiles-daemon.power-saver {
+  background-color: #A3D78A;
+}
+
+#bright {
+  background-color: #ffffff;
+  color: #000000;
+  padding: 0 12px;
+}
+
+#backlight-slider slider {
+  min-height: 0px;
+  min-width: 0px;
+  opacity: 0;
+  background-image: none;
+  border: none;
+  box-shadow: none;
+  background: none;
+}
+#backlight-slider trough {
+  min-height: 10px;
+  min-width: 80px;
+  border-radius: 5px;
+  background: black;
+}
+#backlight-slider highlight {
+  min-width: 10px;
+  border-radius: 5px;
+  background: red;
+}
+
+* {
+  font-family: "Cascadia Code NF";
+  font-size: 14px;
+}
+
+window#waybar {
+  background-color: #000000;
+}
+
+/*# sourceMappingURL=style.css.map */

@@ -1,0 +1,25 @@
+{
+    "include": [
+        "~/.config/waybar/modules/battery.jsonc",
+        "~/.config/waybar/modules/bright.jsonc",
+        "~/.config/waybar/modules/clock.jsonc",
+        "~/.config/waybar/modules/hyprland.jsonc",
+        "~/.config/waybar/modules/network.jsonc",
+        "~/.config/waybar/modules/wireplumber.jsonc"
+    ],
+    "spacing": 12,
+    "modules-left": [
+        "network"
+    ],
+    "modules-center": [
+        "hyprland/workspaces"
+    ],
+    "modules-right": [
+        "hyprland/language",
+        "wireplumber",
+        "battery",
+        "power-profiles-daemon",
+        "group/bright",
+        "clock"
+    ]
+}

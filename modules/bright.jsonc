@@ -1,0 +1,20 @@
+{
+    "group/bright": {
+        "orientation": "horizontal",
+        "drawer": {
+            "children-class": "drawer-slider"
+        },
+        "modules": [
+            "backlight",
+            "backlight/slider"
+        ]
+    },
+    "backlight": {
+        "format": "{icon} {percent}%",
+        "format-icons": [
+            "󰃞",
+            "󰃝",
+            "󰃠"
+        ]
+    }
+}

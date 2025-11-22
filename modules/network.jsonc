@@ -1,0 +1,12 @@
+{
+    "network": {
+        "format-wifi": "{icon} {essid} ({signalStrength}%)",
+        "format-icons": [
+            "󰤯",
+            "󰤟",
+            "󰤢",
+            "󰤥",
+            "󰤨"
+        ]
+    }
+}

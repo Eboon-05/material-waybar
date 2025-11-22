@@ -1,0 +1,27 @@
+{
+    "battery": {
+        "format": "{icon} {capacity}%",
+        "format-charging": "󰂄 {capacity}%",
+        "format-full": "󱟢 {capacity}%",
+        "format-icons": [
+            "󰁺",
+            "󰁻",
+            "󰁼",
+            "󰁽",
+            "󰁾",
+            "󰁿",
+            "󰂀",
+            "󰂁",
+            "󰂂",
+            "󰁹"
+        ]
+    },
+    "power-profiles-daemon": {
+        "format-icons": {
+            "default": "󰔓",
+            "performance": "",
+            "balanced": "",
+            "power-saver": ""
+        }
+    }
+}
