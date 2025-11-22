@@ -1,34 +1,31 @@
 #battery,
 #power-profiles-daemon {
-  padding: 4px 12px;
+  padding: 0 12px;
   color: #000000;
 }
 
 #battery.discharging {
   background-color: #F5C857;
 }
-
 #battery.charging {
   background-color: #A3D78A;
 }
-
 #battery.full {
   background-color: #ABE7B2;
 }
 
 #power-profiles-daemon {
   font-size: 20px;
+  border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
 }
-
 #power-profiles-daemon.performance {
   background-color: #FF5555;
   color: #ffffff;
 }
-
 #power-profiles-daemon.balanced {
   background-color: #F1F3E0;
 }
-
 #power-profiles-daemon.power-saver {
   background-color: #A3D78A;
 }
@@ -58,6 +55,36 @@
   min-width: 10px;
   border-radius: 5px;
   background: red;
+}
+
+#custom-arch {
+  background-color: #1793d1;
+  color: #000;
+  font-size: 32px;
+  padding: 0 12px;
+}
+
+#network {
+  padding: 0 12px;
+  background-color: #F1F3E0;
+  color: #000;
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+}
+#network.wifi {
+  background-color: #ABE0F0;
+}
+
+#workspaces {
+  padding: 0 12px;
+  background-color: #F9E7B2;
+  border-radius: 8px;
+}
+#workspaces button {
+  color: #000;
+}
+#workspaces button.active {
+  color: #D34E4E;
 }
 
 * {

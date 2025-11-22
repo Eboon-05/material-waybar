@@ -1,5 +1,12 @@
 {
     "hyprland/language": {
         "format": "󰌌 {short}"
+    },
+    "hyprland/workspaces": {
+        "format": "<span font='20px'>{icon}</span>",
+        "format-icons": {
+            "active": "",
+            "default": ""
+        }
     }
 }

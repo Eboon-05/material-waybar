@@ -5,20 +5,23 @@
         "~/.config/waybar/modules/clock.jsonc",
         "~/.config/waybar/modules/hyprland.jsonc",
         "~/.config/waybar/modules/network.jsonc",
-        "~/.config/waybar/modules/wireplumber.jsonc"
+        "~/.config/waybar/modules/wireplumber.jsonc",
+        
+        "~/.config/waybar/custom/arch.jsonc"
     ],
-    "spacing": 12,
+    "layer": "top",
     "modules-left": [
-        "network"
+        "hyprland/workspaces"
     ],
     "modules-center": [
-        "hyprland/workspaces"
+        "network",
+        "custom/arch",
+        "battery",
+        "power-profiles-daemon"
     ],
     "modules-right": [
         "hyprland/language",
         "wireplumber",
-        "battery",
-        "power-profiles-daemon",
         "group/bright",
         "clock"
     ]
