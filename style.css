@@ -71,6 +71,10 @@
   border-top-left-radius: 8px;
   border-bottom-left-radius: 8px;
 }
+#network.disconnected {
+  background-color: #ff8181;
+  font-size: 24px;
+}
 #network.wifi {
   background-color: #ABE0F0;
 }
