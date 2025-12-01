@@ -6,6 +6,7 @@
         "~/.config/waybar/modules/hyprland.jsonc",
         "~/.config/waybar/modules/network.jsonc",
         "~/.config/waybar/modules/wireplumber.jsonc",
+        "~/.config/waybar/modules/user.jsonc",
         
         "~/.config/waybar/custom/arch.jsonc"
     ],
@@ -23,6 +24,7 @@
         "hyprland/language",
         "wireplumber",
         "group/bright",
+        "user",
         "clock"
     ]
 }

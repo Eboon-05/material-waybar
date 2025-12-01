@@ -1,5 +1,8 @@
 {
     "clock": {
-        "timezone": "America/Argentina/Buenos_Aires"
+        "format": " {:%H:%M}",
+        "tooltip-format": "󰃭 {:%A %D}",
+        "timezone": "America/Argentina/Buenos_Aires",
+        "locale": "es_AR.UTF-8"
     }
 }

@@ -49,12 +49,12 @@
   min-height: 10px;
   min-width: 80px;
   border-radius: 5px;
-  background: black;
+  background: #000;
 }
 #backlight-slider highlight {
   min-width: 10px;
   border-radius: 5px;
-  background: red;
+  background: #fff;
 }
 
 #custom-arch {
@@ -90,6 +90,38 @@
 #workspaces button.active {
   color: #D34E4E;
 }
+#workspaces button:hover {
+  border-color: transparent;
+  background-color: #cebe90;
+}
+
+#language {
+  background-color: #FF9B0E;
+  color: #000;
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+  padding: 0 12px;
+}
+
+#wireplumber {
+  background-color: #FFBF6E;
+  color: #000;
+  padding: 0 12px;
+}
+
+#user {
+  background-color: #FFBF6E;
+  color: #000;
+  padding: 0 12px;
+}
+
+#clock {
+  background-color: #FF9B0E;
+  color: #000;
+  border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
+  padding: 0 12px;
+}
 
 * {
   font-family: "Cascadia Code NF";
@@ -97,7 +129,7 @@
 }
 
 window#waybar {
-  background-color: #000000;
+  background-color: transparent;
 }
 
 /*# sourceMappingURL=style.css.map */
